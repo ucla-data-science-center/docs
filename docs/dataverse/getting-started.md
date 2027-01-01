@@ -7,6 +7,8 @@ nav_order: 1
 
 # Getting started with UCLA Dataverse
 
+> **UCLA Dataverse is temporarily offline.** These pages describe the new version, which is not open yet. Questions? [Send a request to the Data Science Center](https://uclalibrary.atlassian.net/servicedesk/customer/portal/5).
+
 This page covers what you need to publish a first dataset. For everything else, see the [Dataverse User Guide](https://guides.dataverse.org/en/6.13.1/user/).
 
 ## Before you deposit
