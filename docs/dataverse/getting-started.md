@@ -24,7 +24,7 @@ The [collection policy](../policies/ucla-dataverse-colldev.html) has the full ru
 2. Choose **University of California, Los Angeles**.
 3. Sign in with your UCLA Logon ID.
 
-UCLA users do not need a separate Dataverse account. If you are leaving UCLA, write to us before your Logon ID closes so we can move ownership of your data.
+UCLA users do not need a separate Dataverse account. If you are leaving UCLA, [contact us](https://uclalibrary.atlassian.net/servicedesk/customer/portal/5) before your Logon ID closes so we can move ownership of your data.
 
 ## Collections and datasets
 
@@ -46,7 +46,7 @@ More: [adding a new dataset](https://guides.dataverse.org/en/6.13.1/user/dataset
 * Each file can be up to 9 GB.
 * A ZIP file is unpacked on upload, up to 5,000 files.
 * For folders, or very many files, see [folder upload](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#folder-upload) and [DVUploader](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#command-line-dvuploader).
-* For anything larger, write to us before you start.
+* For anything larger, [contact us](https://uclalibrary.atlassian.net/servicedesk/customer/portal/5) before you start.
 
 ## Share before you publish
 
@@ -62,4 +62,4 @@ To change a published dataset, edit it and publish again. This makes a [new vers
 
 ## Get help
 
-Write to [datascience+dvn@g.ucla.edu](mailto:datascience+dvn@g.ucla.edu) about formats, documentation, large files or restricted data.
+[Send a request to the Data Science Center](https://uclalibrary.atlassian.net/servicedesk/customer/portal/5) about formats, documentation, large files or restricted data.

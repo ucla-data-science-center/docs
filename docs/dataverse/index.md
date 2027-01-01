@@ -15,4 +15,4 @@ has_children: true
 * [Collection policy](../policies/ucla-dataverse-colldev.html): what we accept
 * [Dataverse User Guide](https://guides.dataverse.org/en/6.13.1/user/): everything the software can do
 
-Help: [datascience+dvn@g.ucla.edu](mailto:datascience+dvn@g.ucla.edu)
+Help: [send a request to the Data Science Center](https://uclalibrary.atlassian.net/servicedesk/customer/portal/5)
