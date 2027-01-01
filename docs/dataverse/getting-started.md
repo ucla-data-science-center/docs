@@ -5,126 +5,61 @@ parent: Dataverse
 nav_order: 1
 ---
 
-# Getting Started with UCLA Dataverse
+# Getting started with UCLA Dataverse
 
-UCLA Dataverse is available to UCLA-affiliated researchers, faculty, staff, and students. Use this guide to log in, create your first dataverse, and begin depositing data.
+This page covers what you need to publish a first dataset. For everything else, see the [Dataverse User Guide](https://guides.dataverse.org/en/6.13.1/user/).
 
----
+## Before you deposit
 
-# Accounts and Login
+* UCLA faculty, students and staff can deposit. So can outside collaborators who work with UCLA researchers.
+* Remove personal, confidential or restricted information first.
+* Make sure you have the right to share the data.
+* The default license is [CC0](https://creativecommons.org/publicdomain/zero/1.0/). You can [choose another](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#choosing-a-license).
 
-## What you need
-You need an active UCLA Logon ID that uses Shibboleth authentication.  
-If you need help, visit the UCLA Identity and Accounts Manager:  
-<https://accounts.iam.ucla.edu/>
+The [collection policy](../policies/ucla-dataverse-colldev.html) has the full rules.
 
-You can also contact the Data Science Center for support.
+## Log in
 
-## What happens when I leave UCLA?
-When your affiliation ends, your login access may change.  
-The DSC can help you transfer datasets, update contacts, or move ownership to a collaborator.  
-Email **dsc@ucla.edu** for assistance.
+1. Go to <https://dataverse.ucla.edu> and select **Log In**.
+2. Choose **University of California, Los Angeles**.
+3. Sign in with your UCLA Logon ID.
 
----
+UCLA users do not need a separate Dataverse account. If you are leaving UCLA, write to us before your Logon ID closes so we can move ownership of your data.
 
-# Logging In
+## Collections and datasets
 
-1. Visit <https://dataverse.ucla.edu>
-2. Select **Log In**
-3. Choose **University of California, Los Angeles**
+A **dataset** holds your files and their description. It gets a DOI. A **collection** (formerly called a "dataverse") holds datasets.
 
-![Dataverse Login screen]({{ site.baseurl }}/assets/img/dataverse_login1b.jpg)
+Anyone with a UCLA login can [create a collection](https://guides.dataverse.org/en/6.13.1/user/dataverse-management.html#create-a-new-dataverse-collection), for example for a lab or a project. A collection must be published before others can see what is in it.
 
-![Dataverse Login screen]({{ site.baseurl }}/assets/img/dataverse_login2b.png)
+## Create a dataset
 
-UCLA users do not create separate Dataverse accounts.  
-Always use UCLA SSO.
+1. Open your collection and select **Add Data**, then **New Dataset**.
+2. Fill in the fields marked with an asterisk: title, author, contact email, description and subject.
+3. Add your files, including a README that explains them.
+4. Select **Save Dataset**. It stays a private draft until you publish it.
 
-![Dataverse Login screen]({{ site.baseurl }}/assets/img/dataverse_login3b.png)
+More: [adding a new dataset](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#adding-a-new-dataset).
 
----
+## Add files
 
-# First-Time Login
+* Each file can be up to 9 GB.
+* A ZIP file is unpacked on upload, up to 5,000 files.
+* For folders, or very many files, see [folder upload](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#folder-upload) and [DVUploader](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#command-line-dvuploader).
+* For anything larger, write to us before you start.
 
-![Logging in the first time]({{ site.baseurl }}/assets/img/account-info1.png)
+## Share before you publish
 
-1. Verify your email  
-2. Account information cannot be edited when using UCLA SSO.  
-   For changes, contact UCLA Dataverse Support:  
-   <https://dataverse.ucla.edu/dataverseuser.xhtml?selectTab=accountInfo>
+* A [Preview URL](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#preview-url-to-review-unpublished-dataset) lets reviewers see a draft. There is an anonymous option for blind review.
+* You can [restrict files](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#restricted-files) and say who may have access.
+* You can set an [embargo](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#embargoes). UCLA allows up to 12 months, with extensions on request.
 
----
+## Publish
 
-# Password Help
+Select **Publish** on the dataset page. Publishing **cannot be undone**, and the DOI becomes public.
 
-## UCLA Login Users
-Reset your password through the UCLA IT Support Center:  
-<https://www.it.ucla.edu/iamucla/reset-password>
+To change a published dataset, edit it and publish again. This makes a [new version](https://guides.dataverse.org/en/6.13.1/user/dataset-management.html#dataset-versions), and earlier versions stay available.
 
-## Non-UCLA Accounts
-If you have a legacy Dataverse-only account:
+## Get help
 
-1. Select **Log In**
-2. Choose **Forgot Password**
-3. Enter your email to receive a reset link
-
----
-
-# Creating Your Dataverse and Datasets
-
-## Dataverse or Dataset: What is the difference?
-![Dataverse Diagram]({{ site.baseurl }}/assets/img/Dataverse-Diagram.png)
-
-- A **dataverse** is a container for datasets or other dataverses  
-- A **dataset** holds data files, code, documentation, and metadata
-
----
-
-# Create a Dataverse
-
-![Create a Dataverse]({{ site.baseurl }}/assets/img/new-dataverse.png)
-
-Complete the required fields:
-
-- **Host Dataverse:** Select where it will live  
-- **Dataverse Name:** Full title of the collection  
-- **Affiliation:** Department, project, lab, or journal  
-- **Identifier:** Short URL identifier (no spaces or special characters)  
-- **Category:** Type of dataverse (researcher, project, organization)  
-- **Email:** Contact address for the dataverse  
-- **Description:** Short summary, supports limited HTML
-
-Contact the DSC for help formatting descriptions.
-
----
-
-# Dataset and File Management
-
-![Datasets Diagram]({{ site.baseurl }}/assets/img/dataverse-DatasetDiagram.png)
-
-![Create a Dataset]({{ site.baseurl }}/assets/img/new-dataset01.png)
-
-![Add files to Dataset]({{ site.baseurl }}/assets/img/new-dataset03.png)
-
----
-
-# Licenses and Terms
-
-The default license is **Creative Commons CC0**.  
-Other options can be configured during deposit.
-
-Additional terms can be added for restricted datasets.
-
----
-
-# Geospatial Content
-
-## Metadata views
-![Geospatial Metadata Display View]({{ site.baseurl }}/assets/img/geo_metadata_display.jpg)
-
-![Geospatial Metadata editing screen]({{ site.baseurl }}/assets/img/geo_metadata_edit.jpg)
-
-## GeoBlacklight ingest
-- Geospatial files should be in **WGS-84**  
-- If the original is not in WGS-84, add a converted copy  
-- Contact the DSC for help creating the projection  
+Write to [datascience+dvn@g.ucla.edu](mailto:datascience+dvn@g.ucla.edu) about formats, documentation, large files or restricted data.
