@@ -7,6 +7,8 @@ nav_order: 2
 
 # UCLA Dataverse FAQ
 
+> **UCLA Dataverse is temporarily offline.** These pages describe the new version, which is not open yet. Questions? [Send a request to the Data Science Center](https://uclalibrary.atlassian.net/servicedesk/customer/portal/5).
+
 ## My API token stopped working
 UCLA Dataverse moved to a new version, and old tokens were removed. Log in and [create a new token](https://guides.dataverse.org/en/6.13.1/user/account.html#api-token). Update any script that uses the old one.
 
