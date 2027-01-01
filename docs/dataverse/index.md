@@ -7,12 +7,12 @@ has_children: true
 
 # UCLA Dataverse
 
-UCLA Dataverse is the University's research data repository. It supports faculty, staff, and students who need to publish, preserve, or share data. These guides cover logging in, creating dataverses, depositing datasets, managing permissions, licensing, and geospatial requirements.
+[UCLA Dataverse](https://dataverse.ucla.edu) is UCLA's research data repository. Use it to publish, cite and share your data.
 
-Use the navigation on the left to explore:
+* [Getting Started](getting-started.html): log in and publish your first dataset
+* [FAQ](faq.html): questions specific to UCLA
+* [Geospatial data](geospatial.html)
+* [Collection policy](../policies/ucla-dataverse-colldev.html): what we accept
+* [Dataverse User Guide](https://guides.dataverse.org/en/6.13.1/user/): everything the software can do
 
-- Getting Started  
-- FAQ  
-- Dataset and Dataverse Management  
-- Geospatial Content  
-- Policies and Terms  
+Help: [send a request to the Data Science Center](https://uclalibrary.atlassian.net/servicedesk/customer/portal/5)
